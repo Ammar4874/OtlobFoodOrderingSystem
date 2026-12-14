@@ -1,0 +1,11 @@
+package payments;
+
+import interfaces.Payment;
+
+public class VisaPayment implements Payment {
+
+    @Override
+    public void pay(double amount) {
+        System.out.println("Paid " + amount + " EGP using Visa.");
+    }
+}
